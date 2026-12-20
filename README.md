@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**VladTagunkov/VladTagunkov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Vlad Tagunkov
 
-Here are some ideas to get you started:
+I'm a Data Scientist and AI Engineer with experience in Python and SQL.
+I enjoy exploring new technologies and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Projects
+
+- [guess-number](https://github.com/VladTagunkov/guess-number)
+- [translit](https://github.com/VladTagunkov/translit)
+
+## Currently Learning
+
+Currently learning CUDA, C++, and Go.
