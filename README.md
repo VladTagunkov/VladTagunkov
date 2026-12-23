@@ -5,6 +5,10 @@
 I'm a Data Scientist and AI Engineer with experience in Python and SQL.
 I enjoy exploring new technologies and building practical projects.
 
+## My Stack
+
+Python, Git, Github, Typescript, 
+
 ## My Projects
 
 - [guess-number](https://github.com/VladTagunkov/guess-number)
