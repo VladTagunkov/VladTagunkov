@@ -11,7 +11,7 @@ Python, Git, Github, Typescript,
 
 ## My Projects
 
-- [guess-number](https://github.com/VladTagunkov/guess-number)
+- [guess-number](https://VladTagunkov.github.io/guess-number/)
 - [translit](https://github.com/VladTagunkov/translit)
 
 ## Currently Learning
